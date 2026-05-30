@@ -1,0 +1,78 @@
+<ion-header [translucent]="true" class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/tabs/catalog" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title>Detalle</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="page-content">
+  @if (product(); as item) {
+    <div class="page-container">
+      <div class="gallery">
+        <img
+          [src]="item.images[activeImageIndex()]"
+          [alt]="item.name"
+          loading="lazy"
+          class="main-image"
+        />
+        <div class="thumbnails">
+          @for (image of item.images; track $index) {
+            <button
+              type="button"
+              class="thumb"
+              [class.active]="activeImageIndex() === $index"
+              (click)="selectImage($index)"
+            >
+              <img [src]="image" [alt]="item.name + ' vista ' + ($index + 1)" loading="lazy" />
+            </button>
+          }
+        </div>
+      </div>
+
+      <div class="info">
+        <p class="brand">{{ item.brand }}</p>
+        <h1>{{ item.name }}</h1>
+        <app-price-label [value]="item.price" size="large" />
+
+        <div class="stock" [class.low]="item.stock < 10">
+          <ion-icon name="checkmark-circle-outline"></ion-icon>
+          {{ item.stock }} unidades disponibles
+        </div>
+
+        <p class="description">{{ item.description }}</p>
+
+        <div class="actions">
+          <app-quantity-selector
+            [quantity]="quantity()"
+            [max]="item.stock"
+            (quantityChange)="updateQuantity($event)"
+          />
+          <ion-button expand="block" class="add-btn" (click)="addToCart()">
+            <ion-icon slot="start" name="cart-outline"></ion-icon>
+            Agregar al carrito
+          </ion-button>
+        </div>
+      </div>
+
+      @if (relatedProducts().length > 0) {
+        <section class="related">
+          <h2>Productos relacionados</h2>
+          <div class="related-grid">
+            @for (related of relatedProducts(); track trackById($index, related)) {
+              <app-product-card [product]="related" (addToCart)="addRelatedToCart($event)" />
+            }
+          </div>
+        </section>
+      }
+    </div>
+  } @else {
+    <app-empty-state
+      title="Producto no encontrado"
+      message="El producto que buscas no existe o fue removido."
+      actionLabel="Ir al catálogo"
+      (action)="goToCatalog()"
+    />
+  }
+</ion-content>

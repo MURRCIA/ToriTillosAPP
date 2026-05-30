@@ -1,0 +1,9 @@
+<div class="quantity-selector">
+  <ion-button fill="clear" size="small" (click)="decrease()" [disabled]="quantity() <= 1">
+    <ion-icon slot="icon-only" name="remove-outline"></ion-icon>
+  </ion-button>
+  <span>{{ quantity() }}</span>
+  <ion-button fill="clear" size="small" (click)="increase()" [disabled]="quantity() >= max()">
+    <ion-icon slot="icon-only" name="add-outline"></ion-icon>
+  </ion-button>
+</div>

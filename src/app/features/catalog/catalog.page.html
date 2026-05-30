@@ -1,0 +1,50 @@
+<ion-header [translucent]="true" class="ion-no-border">
+  <ion-toolbar>
+    <ion-title>Catálogo</ion-title>
+  </ion-toolbar>
+  <ion-toolbar>
+    <ion-searchbar
+      placeholder="Buscar zapatillas..."
+      [debounce]="300"
+      (ionInput)="onSearch($event)"
+      class="search-bar"
+    ></ion-searchbar>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="page-content">
+  <div class="page-container">
+    <div class="filters">
+      <ion-icon name="filter-outline"></ion-icon>
+      <div class="chips">
+        @for (category of categories; track category.id) {
+          <ion-chip
+            [class.active]="selectedCategory() === category.id"
+            (click)="selectCategory(category.id)"
+          >
+            {{ category.label }}
+          </ion-chip>
+        }
+      </div>
+    </div>
+
+    @if (loading()) {
+      <div class="products-grid">
+        @for (item of [1, 2, 3, 4, 5, 6]; track item) {
+          <app-skeleton-card />
+        }
+      </div>
+    } @else if (filteredProducts().length === 0) {
+      <app-empty-state
+        title="Sin resultados"
+        message="No encontramos productos con esos filtros. Prueba otra búsqueda."
+      />
+    } @else {
+      <div class="products-grid">
+        @for (product of filteredProducts(); track trackById($index, product)) {
+          <app-product-card [product]="product" (addToCart)="addToCart($event)" />
+        }
+      </div>
+    }
+  </div>
+</ion-content>

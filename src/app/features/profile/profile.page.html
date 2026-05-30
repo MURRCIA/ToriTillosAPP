@@ -1,0 +1,47 @@
+<ion-header [translucent]="true" class="ion-no-border">
+  <ion-toolbar>
+    <ion-title>Perfil</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="page-content">
+  <div class="page-container">
+    @if (user(); as profile) {
+      <div class="profile-card">
+        <ion-avatar>
+          <div class="avatar-text">{{ profile.firstName.charAt(0) }}{{ profile.lastName.charAt(0) }}</div>
+        </ion-avatar>
+        <div>
+          <h2>{{ profile.firstName }} {{ profile.lastName }}</h2>
+          <p>@{{ profile.username }}</p>
+          <span>{{ profile.email }}</span>
+        </div>
+      </div>
+    }
+
+    <section>
+      <h3>
+        <ion-icon name="receipt-outline"></ion-icon>
+        Historial de pedidos
+      </h3>
+
+      <ion-list lines="none" class="orders-list">
+        @for (order of orders; track order.id) {
+          <ion-item class="order-item">
+            <ion-label>
+              <h4>{{ order.id }}</h4>
+              <p>{{ order.date }} · {{ statusLabel(order.status) }}</p>
+              <p>{{ order.items.length }} producto(s)</p>
+            </ion-label>
+            <span slot="end" class="order-total">{{ order.total | toritillosCurrency }}</span>
+          </ion-item>
+        }
+      </ion-list>
+    </section>
+
+    <ion-button expand="block" fill="outline" color="danger" class="logout-btn" (click)="logout()">
+      <ion-icon slot="start" name="log-out-outline"></ion-icon>
+      Cerrar sesión
+    </ion-button>
+  </div>
+</ion-content>

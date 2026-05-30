@@ -2,8 +2,21 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.toritillos.app',
-  appName: 'toritillos-temp',
-  webDir: 'www'
+  appName: 'ToriTillos',
+  webDir: 'www',
+  server: {
+    androidScheme: 'https',
+  },
+  plugins: {
+    SplashScreen: {
+      launchAutoHide: true,
+      backgroundColor: '#0A0A0A',
+    },
+    StatusBar: {
+      style: 'DARK',
+      backgroundColor: '#0A0A0A',
+    },
+  },
 };
 
 export default config;

@@ -1,0 +1,66 @@
+<ion-header [translucent]="true" class="ion-no-border">
+  <ion-toolbar>
+    <ion-title>ToriTillos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="page-content">
+  <div class="page-container">
+    <app-hero-carousel [slides]="heroSlides" />
+
+    <section class="promo-banner animate-in">
+      <div>
+        <ion-icon name="flash-outline"></ion-icon>
+        <div>
+          <h3>Envío express gratis</h3>
+          <p>En pedidos superiores a $600.000 COP</p>
+        </div>
+      </div>
+      <ion-button fill="clear" routerLink="/tabs/catalog">
+        Ver ofertas
+        <ion-icon slot="end" name="arrow-forward-outline"></ion-icon>
+      </ion-button>
+    </section>
+
+    <section>
+      <app-section-header title="Categorías" subtitle="Encuentra tu estilo" />
+      <div class="categories-grid">
+        @for (category of categories; track category.id) {
+          <a [routerLink]="['/tabs/catalog']" [queryParams]="{ category: category.id }" class="category-card">
+            <img [src]="category.image" [alt]="category.label" loading="lazy" />
+            <span>{{ category.label }}</span>
+          </a>
+        }
+      </div>
+    </section>
+
+    <section>
+      <app-section-header title="Destacados" subtitle="Los más demandados">
+        <a routerLink="/tabs/catalog" class="link-more">Ver todo</a>
+      </app-section-header>
+
+      @if (loading()) {
+        <div class="products-grid">
+          @for (item of [1, 2, 3, 4]; track item) {
+            <app-skeleton-card />
+          }
+        </div>
+      } @else {
+        <div class="products-grid">
+          @for (product of featuredProducts(); track trackById($index, product)) {
+            <app-product-card [product]="product" (addToCart)="addToCart($event)" />
+          }
+        </div>
+      }
+    </section>
+
+    <section>
+      <app-section-header title="Nuevas colecciones" subtitle="Recién llegadas" />
+      <div class="products-grid">
+        @for (product of newCollectionProducts(); track trackById($index, product)) {
+          <app-product-card [product]="product" (addToCart)="addToCart($event)" />
+        }
+      </div>
+    </section>
+  </div>
+</ion-content>

@@ -1,0 +1,12 @@
+<div class="empty-state">
+  <div class="icon-wrap">
+    <ion-icon [name]="icon()"></ion-icon>
+  </div>
+  <h3>{{ title() }}</h3>
+  <p>{{ message() }}</p>
+  @if (actionLabel()) {
+    <ion-button fill="outline" color="danger" (click)="action.emit()">
+      {{ actionLabel() }}
+    </ion-button>
+  }
+</div>

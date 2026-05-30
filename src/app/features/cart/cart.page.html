@@ -1,0 +1,77 @@
+<ion-header [translucent]="true" class="ion-no-border">
+  <ion-toolbar>
+    <ion-title>Carrito</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="page-content">
+  @if (cartService.items().length === 0) {
+    <app-empty-state
+      icon="bag-handle-outline"
+      title="Tu carrito está vacío"
+      message="Explora el catálogo y agrega tus zapatillas favoritas."
+      actionLabel="Ir al catálogo"
+      (action)="goToCatalog()"
+    />
+  } @else {
+    <div class="page-container">
+      <div class="items-list">
+        @for (item of cartService.items(); track trackByProductId($index, item)) {
+          <ion-item-sliding>
+            <ion-item lines="none" class="cart-item">
+              <img
+                [src]="item.product.images[0]"
+                [alt]="item.product.name"
+                loading="lazy"
+                slot="start"
+                class="thumb"
+              />
+              <div class="item-info">
+                <p class="brand">{{ item.product.brand }}</p>
+                <h3>{{ item.product.name }}</h3>
+                <app-price-label [value]="item.product.price * item.quantity" />
+                <app-quantity-selector
+                  [quantity]="item.quantity"
+                  [max]="item.product.stock"
+                  (quantityChange)="updateQuantity(item.product.id, $event)"
+                />
+              </div>
+              <ion-button
+                slot="end"
+                type="button"
+                fill="clear"
+                color="danger"
+                class="remove-btn"
+                aria-label="Eliminar producto"
+                (click)="removeItem(item.product.id, $event)"
+              >
+                <ion-icon slot="icon-only" name="trash-outline"></ion-icon>
+              </ion-button>
+            </ion-item>
+            <ion-item-options side="end">
+              <ion-item-option color="danger" (click)="removeItem(item.product.id, $event)">
+                <ion-icon slot="icon-only" name="trash-outline"></ion-icon>
+              </ion-item-option>
+            </ion-item-options>
+          </ion-item-sliding>
+        }
+      </div>
+
+      <div class="summary">
+        <div class="row">
+          <span>Subtotal</span>
+          <span>{{ cartService.summary().subtotal | toritillosCurrency }}</span>
+        </div>
+        <div class="row">
+          <span>Envío</span>
+          <span>{{ cartService.summary().shipping | toritillosCurrency }}</span>
+        </div>
+        <div class="row total">
+          <span>Total</span>
+          <span>{{ cartService.summary().total | toritillosCurrency }}</span>
+        </div>
+        <ion-button expand="block" class="checkout-btn">Proceder al pago</ion-button>
+      </div>
+    </div>
+  }
+</ion-content>

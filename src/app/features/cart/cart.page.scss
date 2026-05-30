@@ -1,0 +1,83 @@
+.page-content {
+  --background: #0a0a0a;
+}
+
+.page-container {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-height: 100%;
+}
+
+.cart-item {
+  --background: #1a1a1a;
+  --border-radius: 16px;
+  margin-bottom: 12px;
+  --padding-start: 12px;
+  --inner-padding-end: 12px;
+}
+
+.thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-right: 12px;
+}
+
+.item-info h3 {
+  margin: 0 0 4px;
+  color: #fff;
+  font-size: 15px;
+}
+
+.brand {
+  margin: 0;
+  color: #737373;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.remove-btn {
+  --padding-start: 8px;
+  --padding-end: 8px;
+  --border-radius: 12px;
+  align-self: center;
+  margin-left: 8px;
+}
+
+.remove-btn ion-icon {
+  font-size: 20px;
+}
+
+.summary {
+  background: #1a1a1a;
+  border-radius: 20px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  margin-top: auto;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  color: #a3a3a3;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.row.total {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 16px 0;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.checkout-btn {
+  --background: #dc2626;
+  --border-radius: 14px;
+  font-weight: 700;
+}

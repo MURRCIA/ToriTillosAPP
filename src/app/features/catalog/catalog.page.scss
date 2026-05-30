@@ -1,0 +1,67 @@
+.page-content {
+  --background: #0a0a0a;
+}
+
+.page-container {
+  padding: 16px;
+}
+
+.search-bar {
+  --background: #1a1a1a;
+  --color: #fff;
+  --placeholder-color: #737373;
+  --border-radius: 12px;
+  padding: 0 8px;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.filters ion-icon {
+  color: #737373;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+}
+
+ion-chip {
+  --background: #1a1a1a;
+  --color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+ion-chip.active {
+  --background: rgba(220, 38, 38, 0.15);
+  --color: #dc2626;
+  border-color: rgba(220, 38, 38, 0.4);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

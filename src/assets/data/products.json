@@ -1,0 +1,287 @@
+[
+  {
+    "id": 1,
+    "name": "Vans Hylane Black White Gum",
+    "brand": "Vans",
+    "description": "Vans Hylane Black White Gum de Vans. Estilo callejero premium para elevar cualquier outfit. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 349900,
+    "stock": 11,
+    "category": "urban",
+    "images": [
+      "https://skywear.co/cdn/shop/files/75F8748A-E4A5-492A-9BC9-8776DA42BBB9_1024x1024@2x.jpg?v=1762226601",
+      "https://skywear.co/cdn/shop/files/ED90EA99-6822-445D-995E-39DFB72CB9D3_1024x1024@2x.jpg?v=1762226601",
+      "https://skywear.co/cdn/shop/files/2C1B2F3B-87D6-474C-83D1-2065EFA85485_1024x1024@2x.jpg?v=1762226601"
+    ],
+    "featured": true,
+    "newCollection": false
+  },
+  {
+    "id": 2,
+    "name": "Adidas Campus White Cloud X Bad Bunny",
+    "brand": "Adidas",
+    "description": "Adidas Campus White Cloud X Bad Bunny de Adidas. Estilo callejero premium para elevar cualquier outfit. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 649900,
+    "stock": 14,
+    "category": "urban",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_1664_00_1024x1024@2x.jpg?v=1750961819",
+      "https://skywear.co/cdn/shop/files/IMG_1648_00_1024x1024@2x.jpg?v=1750961819",
+      "https://skywear.co/cdn/shop/files/IMG_1666_00_1024x1024@2x.jpg?v=1750961819"
+    ],
+    "featured": true,
+    "newCollection": true
+  },
+  {
+    "id": 3,
+    "name": "Vans Knu Skool Potato",
+    "brand": "Vans",
+    "description": "Vans Knu Skool Potato de Vans. Estilo callejero premium para elevar cualquier outfit. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 349900,
+    "stock": 17,
+    "category": "urban",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_7952_fab3779d-f23f-4191-a872-c91667dd1008_1024x1024@2x.jpg?v=1750878898",
+      "https://skywear.co/cdn/shop/files/IMG_7932_40cca149-06bc-41e5-8843-52b82a28abcb_1024x1024@2x.jpg?v=1750878898",
+      "https://skywear.co/cdn/shop/files/IMG_7935_8d961074-6ff1-40f6-8131-7cdbb2877f01_1024x1024@2x.jpg?v=1750878898"
+    ],
+    "featured": true,
+    "newCollection": false
+  },
+  {
+    "id": 4,
+    "name": "New Balance 1906a Triple Black",
+    "brand": "New Balance",
+    "description": "New Balance 1906a Triple Black de New Balance. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 549900,
+    "stock": 20,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_1598_1024x1024@2x.jpg?v=1748291754",
+      "https://skywear.co/cdn/shop/files/IMG_1589_1024x1024@2x.jpg?v=1748291754",
+      "https://skywear.co/cdn/shop/files/IMG_1593_jpg_1024x1024@2x.jpg?v=1748291754"
+    ],
+    "featured": true,
+    "newCollection": true
+  },
+  {
+    "id": 5,
+    "name": "Nike P 6000 Metallic Grey",
+    "brand": "Nike",
+    "description": "Nike P 6000 Metallic Grey de Nike. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 479900,
+    "stock": 23,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_8701_jpg_1024x1024@2x.jpg?v=1745433577",
+      "https://skywear.co/cdn/shop/files/IMG_8699_jpg_1024x1024@2x.jpg?v=1745433577"
+    ],
+    "featured": true,
+    "newCollection": false
+  },
+  {
+    "id": 6,
+    "name": "New Balance 57 40 Black Grey",
+    "brand": "New Balance",
+    "description": "New Balance 57 40 Black Grey de New Balance. Silueta versátil para uso diario con acabados de calidad. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 499900,
+    "stock": 26,
+    "category": "lifestyle",
+    "images": [
+      "https://skywear.co/cdn/shop/files/EF8BC090-780E-48CF-A52F-8E18296C02C5_1024x1024@2x.jpg?v=1745426778",
+      "https://skywear.co/cdn/shop/files/IMG_8851_jpg_1024x1024@2x.jpg?v=1745426781",
+      "https://skywear.co/cdn/shop/files/IMG_8857_jpg_1024x1024@2x.jpg?v=1745426777"
+    ],
+    "featured": true,
+    "newCollection": true
+  },
+  {
+    "id": 7,
+    "name": "Puma Speedcat OG Whisp Of Pink",
+    "brand": "Puma",
+    "description": "Puma Speedcat OG Whisp Of Pink de Puma. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 379900,
+    "stock": 29,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/1368B34B-326B-4F92-BB68-588FD51441FA_1024x1024@2x.jpg?v=1762227105",
+      "https://skywear.co/cdn/shop/files/C1E01CFC-F9F7-419E-A62E-E9B36DC5EE15_1024x1024@2x.jpg?v=1762227106",
+      "https://skywear.co/cdn/shop/files/2B2E46DF-34E6-42D8-BC1E-0E31A4A29124_1024x1024@2x.jpg?v=1762227106"
+    ],
+    "featured": false,
+    "newCollection": false
+  },
+  {
+    "id": 8,
+    "name": "New Balance 9060 Sea Salt White",
+    "brand": "New Balance",
+    "description": "New Balance 9060 Sea Salt White de New Balance. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 589900,
+    "stock": 32,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_2552_00_1024x1024@2x.jpg?v=1737393204",
+      "https://skywear.co/cdn/shop/files/IMG_2556_1024x1024@2x.jpg?v=1737393204",
+      "https://skywear.co/cdn/shop/files/IMG_2555_00_1024x1024@2x.jpg?v=1737393204"
+    ],
+    "featured": true,
+    "newCollection": true
+  },
+  {
+    "id": 9,
+    "name": "New Balance 9060 Grey Matter Timberwolf",
+    "brand": "New Balance",
+    "description": "New Balance 9060 Grey Matter Timberwolf de New Balance. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 589900,
+    "stock": 10,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_6573_1024x1024@2x.jpg?v=1737391972",
+      "https://skywear.co/cdn/shop/files/IMG_6586_00_1024x1024@2x.jpg?v=1737391972",
+      "https://skywear.co/cdn/shop/files/IMG_6584_00_1024x1024@2x.jpg?v=1737391972"
+    ],
+    "featured": true,
+    "newCollection": true
+  },
+  {
+    "id": 10,
+    "name": "New Balance 9060 Concrete Vintage Indigo New Spruce",
+    "brand": "New Balance",
+    "description": "New Balance 9060 Concrete Vintage Indigo New Spruce de New Balance. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 589900,
+    "stock": 13,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_8600_00_1024x1024@2x.jpg?v=1737391566",
+      "https://skywear.co/cdn/shop/files/IMG_8601_1024x1024@2x.jpg?v=1737391566",
+      "https://skywear.co/cdn/shop/files/IMG_8595_00_1024x1024@2x.jpg?v=1737391566"
+    ],
+    "featured": true,
+    "newCollection": true
+  },
+  {
+    "id": 11,
+    "name": "Salomon XT 6 Black Silver",
+    "brand": "Salomon",
+    "description": "Salomon XT 6 Black Silver de Salomon. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 629900,
+    "stock": 16,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/31B0677C-DCAB-4EF3-A1DE-67BF2BD75D55_1024x1024@2x.jpg?v=1762373439",
+      "https://skywear.co/cdn/shop/files/F4CA5076-0713-488E-B570-199D3F8ABB9F_1024x1024@2x.jpg?v=1762373439",
+      "https://skywear.co/cdn/shop/files/15006562-6CF5-4269-9C97-ABC8C2DB1ABC_1024x1024@2x.jpg?v=1762373439"
+    ],
+    "featured": false,
+    "newCollection": false
+  },
+  {
+    "id": 12,
+    "name": "Adidas Response CL Bad Bunny Paso Fino",
+    "brand": "Adidas",
+    "description": "Adidas Response CL Bad Bunny Paso Fino de Adidas. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 649900,
+    "stock": 19,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/B0025895-7092-4FDF-B361-4C8E65536639_1024x1024@2x.jpg?v=1762219603",
+      "https://skywear.co/cdn/shop/files/C4BD27A0-DC2E-4273-B926-629ACD596D1D_1024x1024@2x.jpg?v=1762219603",
+      "https://skywear.co/cdn/shop/files/4D6BE255-41E2-4171-B417-0FBE623EBFE8_1024x1024@2x.jpg?v=1762219603"
+    ],
+    "featured": false,
+    "newCollection": false
+  },
+  {
+    "id": 13,
+    "name": "Nike V2k Run W B",
+    "brand": "Nike",
+    "description": "Nike V2k Run W B de Nike. Diseñada para rendimiento y confort en cada kilómetro. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 529900,
+    "stock": 22,
+    "category": "running",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_8830_00_1024x1024@2x.jpg?v=1752772941",
+      "https://skywear.co/cdn/shop/files/IMG_8824_00_1024x1024@2x.jpg?v=1752772941",
+      "https://skywear.co/cdn/shop/files/IMG_8827_00_1024x1024@2x.jpg?v=1752772941"
+    ],
+    "featured": false,
+    "newCollection": false
+  },
+  {
+    "id": 14,
+    "name": "Adidas Forum Low",
+    "brand": "Adidas",
+    "description": "Adidas Forum Low de Adidas. Inspiración de cancha con estética streetwear icónica. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 389900,
+    "stock": 25,
+    "category": "basketball",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_5179_00_1024x1024@2x.jpg?v=1750957626"
+    ],
+    "featured": false,
+    "newCollection": true
+  },
+  {
+    "id": 15,
+    "name": "Converse Chuck Taylor All Star Black",
+    "brand": "Converse",
+    "description": "Converse Chuck Taylor All Star Black de Converse. Estilo callejero premium para elevar cualquier outfit. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 299900,
+    "stock": 28,
+    "category": "urban",
+    "images": [
+      "https://skywear.co/cdn/shop/files/E76B300B-4854-498E-AE44-806E9C822196_1024x1024@2x.jpg?v=1764135742",
+      "https://skywear.co/cdn/shop/files/5C1F3D6A-AF12-49D0-B0A6-A8E9E5DF147F_1024x1024@2x.jpg?v=1764135742",
+      "https://skywear.co/cdn/shop/files/A1299DD6-40F4-4848-B80C-5C9062AFEF90_1024x1024@2x.jpg?v=1764135742"
+    ],
+    "featured": false,
+    "newCollection": false
+  },
+  {
+    "id": 16,
+    "name": "Air Force 1",
+    "brand": "Nike",
+    "description": "Air Force 1 de Nike. Estilo callejero premium para elevar cualquier outfit. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 459900,
+    "stock": 31,
+    "category": "urban",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_7014_00_1024x1024@2x.jpg?v=1737401315",
+      "https://skywear.co/cdn/shop/files/IMG_7005_00_1024x1024@2x.jpg?v=1737401315",
+      "https://skywear.co/cdn/shop/files/IMG_6993_00_1024x1024@2x.jpg?v=1737401315"
+    ],
+    "featured": false,
+    "newCollection": false
+  },
+  {
+    "id": 17,
+    "name": "Adidas Handball Spezial Night Indigo",
+    "brand": "Adidas",
+    "description": "Adidas Handball Spezial Night Indigo de Adidas. Inspiración de cancha con estética streetwear icónica. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 449900,
+    "stock": 9,
+    "category": "basketball",
+    "images": [
+      "https://skywear.co/cdn/shop/files/91C3D6BF-5B88-46FC-8B0A-F5A913645DF9_1024x1024@2x.jpg?v=1762200514",
+      "https://skywear.co/cdn/shop/files/C0166C3E-E114-4189-8955-14D1C3411F24_1024x1024@2x.jpg?v=1762200514",
+      "https://skywear.co/cdn/shop/files/545D33A2-FEF9-48A7-BC8E-44FC467F75CA_1024x1024@2x.jpg?v=1762200514"
+    ],
+    "featured": false,
+    "newCollection": false
+  },
+  {
+    "id": 18,
+    "name": "Nike Dunk SB Otomo Katsuhiro Low",
+    "brand": "Nike",
+    "description": "Nike Dunk SB Otomo Katsuhiro Low de Nike. Inspiración de cancha con estética streetwear icónica. Disponible en ToriTillos con envío a todo Colombia.",
+    "price": 899900,
+    "stock": 12,
+    "category": "basketball",
+    "images": [
+      "https://skywear.co/cdn/shop/files/IMG_0898_1024x1024@2x.jpg?v=1751485861",
+      "https://skywear.co/cdn/shop/files/IMG_0903_00_1024x1024@2x.jpg?v=1751485861",
+      "https://skywear.co/cdn/shop/files/IMG_0902_00_1024x1024@2x.jpg?v=1751485861"
+    ],
+    "featured": true,
+    "newCollection": false
+  }
+]

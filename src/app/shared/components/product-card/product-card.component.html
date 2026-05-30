@@ -1,0 +1,27 @@
+<a [routerLink]="['/product', product().id]" class="product-card group block">
+  <div class="image-wrap">
+    <img
+      [src]="product().images[0]"
+      [alt]="product().name"
+      loading="lazy"
+      class="product-image"
+    />
+    @if (product().newCollection) {
+      <span class="badge badge-new">Nuevo</span>
+    }
+    @if (product().featured) {
+      <span class="badge badge-featured">Destacado</span>
+    }
+  </div>
+
+  <div class="content">
+    <p class="brand">{{ product().brand }}</p>
+    <h3 class="name">{{ product().name }}</h3>
+    <div class="footer">
+      <span class="price">{{ product().price | toritillosCurrency }}</span>
+      <button type="button" class="cart-btn" (click)="onAddToCart($event)" aria-label="Agregar al carrito">
+        <ion-icon name="cart-outline"></ion-icon>
+      </button>
+    </div>
+  </div>
+</a>

@@ -1,0 +1,19 @@
+.quantity-selector {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 2px 4px;
+}
+
+span {
+  min-width: 28px;
+  text-align: center;
+  color: #fff;
+  font-weight: 600;
+}
+
+ion-button {
+  --color: #fff;
+}

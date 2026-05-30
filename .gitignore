@@ -9,9 +9,19 @@
 UserInterfaceState.xcuserstate
 $RECYCLE.BIN/
 
+# Logs and temporary files
 *.log
 log.txt
+debug-*.log
+*.tmp
+.tmp
 
+# Local editor folders
+.cursor/
+.history/
+
+# Large local capture files (not required in repository)
+*.har
 
 /.sourcemaps
 /.versions

@@ -1,0 +1,21 @@
+.tab-bar {
+  --background: rgba(10, 10, 10, 0.95);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+ion-tab-button {
+  --color: #737373;
+  --color-selected: #dc2626;
+}
+
+ion-badge {
+  position: absolute;
+  top: 6px;
+  right: calc(50% - 24px);
+  font-size: 10px;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+}
